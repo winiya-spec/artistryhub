@@ -1,0 +1,26 @@
+@charset "utf-8";
+
+/* reset */
+a{text-decoration: none; color: inherit;}
+html, body {height: 100%;}
+
+/* wrap */
+#wrap {height: 100%;}
+#gnb{width: 100%; height: 50px; position: fixed; left:0; top:0;}
+#gnb ul li { width: 25%; height: 50px; float: left; background-color: #eaeaea; text-align: center;
+line-height: 50px;}
+#gnb ul li a{display: block;}
+#gnb ul li a:hover{background-color: #c00; color: #fff;}
+#container {height: 100%;}
+#container section {width: 100%; height: 100%; background-size: cover;}
+#menu1 {background: url(../images/spot1.jpg)no-repeat;}
+#menu2 {background: url(../images/spot2.jpg)no-repeat;}
+#menu3 {background: url(../images/spot3.jpg)no-repeat;}
+#menu4 {background: url(../images/spot4.jpg)no-repeat;}
+
+
+#container section h2, #container section p{position: absolute; left: 50%; transform: translateX(-50%);}
+#container section h2 {background-color: #c00; font-size: 40px; color: #fff;
+width: 300px; padding: 20px; text-align: center; margin: 0 auto; top: 20%;} 
+#container section p {background-color: rgba(255, 255, 255, 0.7); width: 500px;
+height: 200px; padding: 20px; border-radius: 10px; border: 2px solid #ccc; margin: 100px auto 0; top: 35%;}
